@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Slingshot Band Shadow -->
+    <path
+        android:strokeColor="#0F172A"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M32,52 Q54,80 76,52" />
+
+    <!-- Slingshot Elastic Band (Gold/Amber) -->
+    <path
+        android:strokeColor="#F59E0B"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M32,50 Q54,78 76,50" />
+
+    <!-- Slingshot Left Post -->
+    <path
+        android:strokeColor="#94A3B8"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M32,44 L32,56" />
+
+    <!-- Slingshot Right Post -->
+    <path
+        android:strokeColor="#94A3B8"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M76,44 L76,56" />
+
+    <!-- Coin Drop Shadow -->
+    <path
+        android:fillColor="#0B0F19"
+        android:pathData="M54,48m-18,0a18,18 0 1,0 36,0a18,18 0 1,0 -36,0" />
+
+    <!-- Coin Outer Rim (Gold) -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M54,45m-18,0a18,18 0 1,0 36,0a18,18 0 1,0 -36,0" />
+
+    <!-- Coin Inner Face (Bright Warm Yellow) -->
+    <path
+        android:fillColor="#FEF08A"
+        android:pathData="M54,45m-15,0a15,15 0 1,0 30,0a15,15 0 1,0 -30,0" />
+
+    <!-- Coin Inner Accent Border -->
+    <path
+        android:strokeColor="#FBBF24"
+        android:strokeWidth="1"
+        android:pathData="M54,45m-13.5,0a13.5,13.5 0 1,0 27,0a13.5,13.5 0 1,0 -27,0" />
+
+    <!-- Stylized Minimal Letter 'K' inside Coin -->
+    <!-- Vertical Stem -->
+    <path
+        android:strokeColor="#1E1B4B"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M48,37 L48,53" />
+    <!-- Upper Arm -->
+    <path
+        android:strokeColor="#1E1B4B"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M48,45 L58,37" />
+    <!-- Lower Arm -->
+    <path
+        android:strokeColor="#1E1B4B"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M48,45 L59,53" />
+
+    <!-- Dynamic Sparkle Trail Dots -->
+    <path
+        android:fillColor="#FDE047"
+        android:pathData="M72,28m-2.5,0a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M79,21m-1.8,0a1.8,1.8 0 1,0 3.6,0a1.8,1.8 0 1,0 -3.6,0" />
+
+    <path
+        android:fillColor="#FDE047"
+        android:pathData="M64,23m-1.2,0a1.2,1.2 0 1,0 2.4,0a1.2,1.2 0 1,0 -2.4,0" />
+
+</vector>
