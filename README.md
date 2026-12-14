@@ -6,6 +6,14 @@ Built natively in Kotlin using Android's high-performance 2D Canvas API, dynamic
 
 ---
 
+### 📥 Direct Download (.apk)
+Click below to download and install the Android application directly on your phone:
+
+👉 **[📲 Download KodSling.apk (Latest Release)](https://github.com/Hajoshkod/KodSling/releases/latest/download/KodSling.apk)**  
+*(Or browse all releases on the [GitHub Releases Page](https://github.com/Hajoshkod/KodSling/releases))*
+
+---
+
 ## 📱 Screenshots
 
 <p align="center">
