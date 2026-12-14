@@ -6,6 +6,16 @@ Built natively in Kotlin using Android's high-performance 2D Canvas API, dynamic
 
 ---
 
+## 📱 Screenshots
+
+<p align="center">
+  <img src="screenshots/gameplay.jpg" width="280" alt="Main Gameplay Screen" />
+  <img src="screenshots/word_length_settings.jpg" width="280" alt="Word Length Settings" />
+  <img src="screenshots/sound_settings.jpg" width="280" alt="Sound Helper Settings" />
+</p>
+
+---
+
 ## ✨ Features
 
 - 🎯 **Physics-Driven Slingshot Mechanics**: Realistic gravity, air drag, elastic band tension, coin collisions, trajectory preview dots, and magnetic target hole attraction.
