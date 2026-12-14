@@ -1,3 +1,4 @@
+// Developed by Hajoshkod // 2026
 package com.kodsling
 
 import android.app.Activity

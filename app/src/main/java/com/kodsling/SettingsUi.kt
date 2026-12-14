@@ -196,7 +196,7 @@ class SettingsUi(
 
         val u0 = min(w / 1080f, h / 1920f)
         val hu = when (page) {
-            SettingsPage.MENU -> 880f
+            SettingsPage.MENU -> 920f
             SettingsPage.SOUND -> 1060f
             SettingsPage.WORDS -> 810f
             SettingsPage.HOLES -> 680f
@@ -309,7 +309,8 @@ class SettingsUi(
         menuRow(c, l, r, top + 160f * k, "🔊", "Sound", soundSub, 0xFF29B6F6.toInt()) { page = SettingsPage.SOUND }
         menuRow(c, l, r, top + 332f * k, "🔤", "Word length", when (mode()) { 0 -> "3 letter words"; 1 -> "5 letter words"; else -> "Mixed words" }, 0xFFFF7043.toInt()) { page = SettingsPage.WORDS }
         menuRow(c, l, r, top + 504f * k, "🕳️", "Holes", if (holes() == 2) "Two holes" else "One hole", 0xFF26A69A.toInt()) { page = SettingsPage.HOLES }
-        button(c, (l + r) / 2 - 220f * k, top + 694f * k, (l + r) / 2 + 220f * k, top + 818f * k, "Done", 0xFF43A047.toInt(), 58f * k) { close() }
+        button(c, (l + r) / 2 - 220f * k, top + 684f * k, (l + r) / 2 + 220f * k, top + 804f * k, "Done", 0xFF43A047.toInt(), 58f * k) { close() }
+        txt(c, "Developed by Hajoshkod © 2026", (l + r) / 2, top + 865f * k, 26f * k, 0xFF90A4AE.toInt(), Paint.Align.CENTER)
     }
 
     private fun drawSound(c: Canvas, l: Float, top: Float, r: Float) {

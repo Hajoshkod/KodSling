@@ -63,5 +63,11 @@ com.kodsling
 
 ---
 
+## 👨‍💻 Developer & Credits
+
+Developed by **Hajoshkod** // 2026
+
+---
+
 ## 📄 License
 Distributed under the MIT License. See `LICENSE` for more information.
